@@ -105,7 +105,7 @@
     }
 
     .footer-bottom {
-        text-align: left;
+        text-align: center;
     }
 }
 
@@ -299,35 +299,6 @@
 
     .contact-hero h1 {
         font-size: 3.8rem;
-    }
-
-}
-
-/* =================================
-   REFERENCES PAGE - DESKTOP
-================================= */
-
-@media screen and (min-width: 768px) {
-
-    .references-hero {
-        padding: 5rem 2rem;
-    }
-
-    .references-hero h1 {
-        font-size: 3.5rem;
-    }
-
-    .references-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 2rem;
-    }
-
-}
-
-@media screen and (min-width: 1100px) {
-
-    .references-grid {
-        grid-template-columns: repeat(3, 1fr);
     }
 
 }
